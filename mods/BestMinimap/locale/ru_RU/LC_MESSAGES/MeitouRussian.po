@@ -1,0 +1,422 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Under attack: "
+msgstr "Под ударом: "
+
+msgid "Show / hide key"
+msgstr "Клавиша показа и скрытия"
+
+msgid "Zoom in key"
+msgstr "Клавиша приближения"
+
+msgid "Zoom out key"
+msgstr "Клавиша отдаления"
+
+msgid "Bigger key"
+msgstr "Клавиша увеличения"
+
+msgid "Smaller key"
+msgstr "Клавиша уменьшения"
+
+msgid "Who is shown"
+msgstr "Кто показан"
+
+msgid "Towns and places"
+msgstr "Города и места"
+
+msgid "Attack alert"
+msgstr "Предупреждение об атаке"
+
+msgid "Camera range"
+msgstr "Диапазон камер"
+
+msgid "Information below the map"
+msgstr "Информация ниже карты"
+
+msgid "Game panel"
+msgstr "Игровая панель"
+
+msgid "As on the game map"
+msgstr "Как на игровой карте"
+
+msgid "Other squads"
+msgstr "Другие отряды"
+
+msgid "All squads"
+msgstr "Всем отрядам"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Off - no minimap at all."
+msgstr "Выключено - нет мини-карты вообще."
+
+msgid "Shown"
+msgstr "показанный"
+
+msgid "The same switch as the show / hide key."
+msgstr "Тот же самый переключатель, что и у шоу/скрытого ключа."
+
+msgid "Lock position"
+msgstr "Замкнутая позиция"
+
+msgid "Off - drag the minimap with the left mouse button."
+msgstr "Выключено - перетащите мини-карту левой кнопкой мыши."
+
+msgid "Centre on the selected"
+msgstr "Центр по выбранным"
+
+msgid "Off - on the centre of the camera."
+msgstr "Выключено - по центру камеры."
+
+msgid "Rotate with the camera"
+msgstr "Вращайтесь с камерой"
+
+msgid "Off - north is always up."
+msgstr "С севера - всегда вверх."
+
+msgid "Range, m"
+msgstr "Дальность, м"
+
+msgid "From the centre to the edge. The wheel over the minimap and the zoom keys change it too. The map picture of the game has about 70 m in a pixel, so below about 1500 m it gets blurry."
+msgstr "От центра до края. Колесо над мини-картой и клавиши масштабирования также меняют его. Картографическое изображение игры имеет около 70 м в пикселе, поэтому ниже около 1500 м оно размывается."
+
+msgid "Right click - go there"
+msgstr "Правый клик - иди туда"
+
+msgid "Right click on the minimap sends the selected characters to that spot, as a right click on the ground does."
+msgstr "Правильный щелчок по мини-карте отправляет выбранные символы в это место, как и правильный щелчок на земле."
+
+msgid "Double click - camera there"
+msgstr "Двойной клик - камера там"
+
+msgid "A double left click on the minimap moves the camera to that spot, if the camera can go that far from your characters (the camera range line). Farther - nothing happens."
+msgstr "Двойной левый щелчок по мини-карте перемещает камеру в это место, если камера может уйти так далеко от ваших персонажей (линия диапазона камеры). Дальше — ничего не происходит."
+
+msgid "Shape"
+msgstr "форма"
+
+msgid "Circle"
+msgstr "Круг"
+
+msgid "Square"
+msgstr "Площадь"
+
+msgid "Rectangle"
+msgstr "прямоугольник"
+
+msgid "The rectangle is 16:10, its width is the Size."
+msgstr "Прямоугольник 16:10, его ширина — Размер."
+
+msgid "Size, px"
+msgstr "Размер, px"
+
+msgid "Diameter of the circle, side of the square, width of the rectangle. CTRL+wheel over the minimap changes it too."
+msgstr "Диаметр круга, сторона квадрата, ширина прямоугольника. CTRL+wheel Минимум также меняет его."
+
+msgid "Frame"
+msgstr "каркас"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Line"
+msgstr "Линия"
+
+msgid "Game panel - the skin of the game's own panels (and of interface mods); the circle gets a line in the colour of the game palette."
+msgstr "Панель игры — кожа собственных панелей игры (и модов интерфейса); круг получает линию в цвете игровой палитры."
+
+msgid "Frame colour"
+msgstr "Цвет рамы"
+
+msgid "auto - from the palette of the game (and of interface mods)."
+msgstr "Auto - из палитры игры (и интерфейсных модов)."
+
+msgid "Background"
+msgstr "Предыстория"
+
+msgid "Colour where the map picture ends."
+msgstr "Цвет, на котором заканчивается карта."
+
+msgid "Opacity"
+msgstr "открытость"
+
+msgid "1-10 (10% steps). Only the map: the markers stay opaque."
+msgstr "1-10 (10% шагов). Только карта: маркеры остаются непрозрачными."
+
+msgid "Marker size, px"
+msgstr "Размер маркера, px"
+
+msgid "Tooltips"
+msgstr "Толлипы"
+
+msgid "Hover a town or a character on the minimap: name, faction and relations, squad, bounty."
+msgstr "Наведите на карту город или персонаж: имя, фракция и отношения, отряд, награда."
+
+msgid "Show camera direction"
+msgstr "Показать направление камеры"
+
+msgid "A small arrow in the centre."
+msgstr "Маленькая стрелка в центре."
+
+msgid "Camera arrow size, px"
+msgstr "Размер стрелки камеры, px"
+
+msgid "Arrow size in pixels, independently of marker size."
+msgstr "Размер стрелы в пикселях, независимо от размера маркера."
+
+msgid "Camera arrow colour"
+msgstr "Цвет стрелки камеры"
+
+msgid "The white arrow is hard to see on light sand - pick a brighter or darker one."
+msgstr "Белую стрелу трудно разглядеть на светлом песке — выберите ярче или темнее."
+
+msgid "Your squad"
+msgstr "Ваш отряд"
+
+msgid "Allies"
+msgstr "союзники"
+
+msgid "Neutrals"
+msgstr "Нейтралы"
+
+msgid "Enemies"
+msgstr "Враги"
+
+msgid "Animals"
+msgstr "Животные"
+
+msgid "The dead"
+msgstr "Погибшие"
+
+msgid "Dimmed."
+msgstr "Потускнел."
+
+msgid "Facing"
+msgstr "обращенный"
+
+msgid "A small nose on each dot: where the character looks."
+msgstr "Маленький нос на каждой точке: куда смотрит персонаж."
+
+msgid "Flip the facing"
+msgstr "Повернись лицом"
+
+msgid "If the noses point backwards."
+msgstr "Если носы направлены назад."
+
+msgid "Character names"
+msgstr "Имена персонажей"
+
+msgid "A name under every dot. Many dots - many names."
+msgstr "Имя под каждой точкой. Много точек — много имен."
+
+msgid "Bounties"
+msgstr "Награды"
+
+msgid "A gold ring and the sum on characters with a price on their head."
+msgstr "Золотое кольцо и сумма на персонажей с ценой на голове."
+
+msgid "Squad names"
+msgstr "Названия отрядов"
+
+msgid "The name of a squad over its leader."
+msgstr "Название отряда над его руководителем."
+
+msgid "Your squad colour"
+msgstr "Цвет вашей команды"
+
+msgid "auto - the colour the game gives this character on the big map."
+msgstr "Авто — цвет, который игра придает этому персонажу на большой карте."
+
+msgid "Allies colour"
+msgstr "Цветные союзники"
+
+msgid "Neutrals colour"
+msgstr "Нейтральный цвет"
+
+msgid "Enemies colour"
+msgstr "Цвет врагов"
+
+msgid "Animals colour"
+msgstr "Цвет животных"
+
+msgid "Bounty colour"
+msgstr "Цвет награды"
+
+msgid "Squad name colour"
+msgstr "Цвет имени отряда"
+
+msgid "Towns"
+msgstr "Города"
+
+msgid "Everything the big map marks: towns, outposts, camps, nests, ruins - as the game knows them."
+msgstr "Все на большой карте обозначено: города, форпосты, лагеря, гнезда, руины — как их знает игра."
+
+msgid "Town names"
+msgstr "Городские имена"
+
+msgid "Names up to range, m"
+msgstr "Наименования до диапазона, м"
+
+msgid "Town names are shown while the range is not wider than this: on the whole map they would merge."
+msgstr "Названия городов показаны, а диапазон не шире: на всей карте они бы слились."
+
+msgid "Town radius"
+msgstr "Радиус города"
+
+msgid "A thin white circle: how far the town reaches."
+msgstr "Тонкий белый круг: как далеко простирается город."
+
+msgid "Town icons"
+msgstr "Городские иконы"
+
+msgid "Diamonds"
+msgstr "Бриллианты"
+
+msgid "As on the game map - the icons of the big map, from the game's interface and interface mods. Places the big map has no icon for get a diamond."
+msgstr "Как и на игровой карте - иконки большой карты, из интерфейса игры и интерфейсных модов. Места на большой карте не имеют значка для получения бриллианта."
+
+msgid "Town icon size, px"
+msgstr "Размер иконы города, px"
+
+msgid "Town name size, px"
+msgstr "Размер названия города, px"
+
+msgid "0 - like the other labels."
+msgstr "0 - как и другие этикетки."
+
+msgid "Town colour"
+msgstr "Цвет города"
+
+msgid "auto - by the relations of the town's faction to yours: red hostile, green ally."
+msgstr "Авто - по отношениям фракции города к вашей: красная враждебная, зеленая союзница."
+
+msgid "Map-markers markers"
+msgstr "Маркеры картографических маркеров"
+
+msgid "Markers of the Map-markers mod, from the current save."
+msgstr "Markers of the Map-markers mod, из текущего сохранения."
+
+msgid "WantedMap targets"
+msgstr "Цели WantedMap"
+
+msgid "Targets of the WantedMap mod, as of the last look at the big map."
+msgstr "Цели мода WantedMap, начиная с последнего взгляда на большую карту."
+
+msgid "Pin to the edge"
+msgstr "Пин до края"
+
+msgid "Markers of Map-markers and WantedMap that are out of range stay at the edge, pointing the way."
+msgstr "Маркеры Map-маркеров и WantedMap, которые находятся вне диапазона, остаются на краю, указывая путь."
+
+msgid "Alert when your people are attacked"
+msgstr "Предупреждение, когда ваши люди подвергаются нападению"
+
+msgid "A pulsing ring on the minimap where a character of your faction is attacked; out of range - at the edge, pointing the way."
+msgstr "Пульсирующее кольцо на карте, где на персонажа вашей фракции нападают; вне зоны досягаемости — на краю, указывая путь."
+
+msgid "Alert colour"
+msgstr "Цвет оповещения"
+
+msgid "Alert lasts, s"
+msgstr "Предупреждение продолжается, с"
+
+msgid "How long the ring stays after the last attack."
+msgstr "Как долго кольцо остается после последней атаки?"
+
+msgid "Message in the game"
+msgstr "Сообщение в игре"
+
+msgid "Under attack: and the names - in the game's message line, at most once in 3 seconds."
+msgstr "Под атакой: и имена — в строке сообщения игры, максимум один раз за 3 секунды."
+
+msgid "Flash the frame"
+msgstr "Вспышка рамы"
+
+msgid "While someone is attacked the frame of the minimap blinks in the alert colour."
+msgstr "В то время как кто-то подвергается нападению, кадр мини-карты мигает в цвете оповещения."
+
+msgid "Show how far the camera can go"
+msgstr "Как далеко может зайти камера"
+
+msgid "The map boundary around your characters. Camera height and terrain can slightly reduce its actual reach."
+msgstr "Граница карты вокруг ваших персонажей. Высота камеры и рельеф местности могут немного уменьшить ее фактическую досягаемость."
+
+msgid "Camera range, m"
+msgstr "Диапазон камер, м"
+
+msgid "0 - use the verified game limit automatically. If another camera mod changes it and the limit cannot be detected, enter the distance manually."
+msgstr "0 - использовать верифицированный лимит игры автоматически. Если другой мод камеры изменяет его, и предел не может быть обнаружен, введите расстояние вручную."
+
+msgid "Camera line width, px"
+msgstr "Ширина линии камеры, px"
+
+msgid "Camera line colour"
+msgstr "Цвет камеры"
+
+msgid "Camera line style"
+msgstr "Стиль камеры"
+
+msgid "Dotted"
+msgstr "Доттед"
+
+msgid "Solid"
+msgstr "твердый"
+
+msgid "Show zoom level"
+msgstr "Показать уровень зума"
+
+msgid "100% is the default range (2000). Zooming in raises the percentage. The strip disappears when all its fields are off."
+msgstr "100% - это диапазон по умолчанию (2000). Зуминг повышает процент. Полоса исчезает, когда все ее поля выключены."
+
+msgid "Show centre coordinates"
+msgstr "Показать координаты центра"
+
+msgid "X and Z of the minimap centre, in metres. Follows the selected characters when that centring mode is enabled."
+msgstr "X и Z центра мини-карты, в метрах. Следует за выбранными персонажами, когда включен этот режим центрирования."
+
+msgid "Camera direction"
+msgstr "Направление камеры"
+
+msgid "Camera heading in degrees: 000 is north on the map, 090 east, 180 south and 270 west."
+msgstr "Камера движется в градусах: 000 - север на карте, 090 - восток, 180 - юг и 270 - запад."
+
+msgid "Show real-world clock"
+msgstr "Показать реальные часы"
+
+msgid "Local computer time, in 24-hour HH:MM format."
+msgstr "Локальное компьютерное время в 24-часовом формате HH:MM."
+
+msgid "Updates per second"
+msgstr "Обновления в секунду"
+
+msgid "How often the whole minimap is redrawn: the map, dots, names, the camera arrow. Higher - smoother when the camera moves, a little more work for the processor; the game FPS does not depend on it."
+msgstr "Как часто перерисовывается вся миникарта: карта, точки, имена, стрелка камеры. Выше — плавнее при движении камеры, немного больше работы для процессора; игра FPS от него не зависит."
+
+msgid "Map picture limit, px"
+msgstr "Ограничение по карте, px"
+
+msgid "A bigger map picture is scaled down in memory to this size."
+msgstr "Большая картинка на карте уменьшена в памяти до такого размера."
+
+msgid "Swap red and blue"
+msgstr "Своп красный и синий"
+
+msgid "If the colours of the minimap look wrong (blue sand)."
+msgstr "Если цвета мини-карты выглядят неправильно (синий песок)."
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "In RE_Kenshi_log.txt."
+msgstr "в RE_Kenshi_log.txt."
+
+msgid "Left"
+msgstr "Левый"
+
+msgid "Top"
+msgstr "Топ"
+
